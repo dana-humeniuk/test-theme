@@ -10,7 +10,7 @@
       <?php echo esc_html(get_bloginfo("name")); ?>
     </p>
 
-    <h1 class="text-4xl font-semibold tracking-tight text-stone-950 sm:text-6xl">Something new is taking shape.</h1>
+    <h1 class="text-6xl font-semibold uppercase tracking-tight text-red-950 sm:text-9xl">Something new is taking shape.</h1>
 
     <p class="mx-auto mt-6 max-w-xl text-base leading-7 text-stone-600 sm:text-lg">We’re building a thoughtful digital experience. Please check back soon.</p>
   </div>
