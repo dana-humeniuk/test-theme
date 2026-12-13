@@ -1,0 +1,112 @@
+{
+  "key": "group_theme_flexible_content",
+  "title": "Flexible Content",
+  "fields": [
+    {
+      "key": "field_theme_flexible_content",
+      "label": "Content",
+      "name": "content",
+      "type": "flexible_content",
+      "layouts": {
+        "layout_theme_why_choose": {
+          "key": "layout_theme_why_choose",
+          "name": "why_choose",
+          "label": "Why Choose Us",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_theme_why_choose_heading",
+              "label": "Heading",
+              "name": "heading",
+              "type": "text",
+              "required": 1
+            },
+            {
+              "key": "field_theme_why_choose_intro",
+              "label": "Introduction",
+              "name": "intro",
+              "type": "textarea",
+              "rows": 2,
+              "new_lines": ""
+            },
+            {
+              "key": "field_theme_why_choose_features",
+              "label": "Features",
+              "name": "features",
+              "type": "repeater",
+              "layout": "block",
+              "button_label": "Add feature",
+              "sub_fields": [
+                {
+                  "key": "field_theme_why_choose_feature_icon",
+                  "label": "Icon",
+                  "name": "icon",
+                  "type": "select",
+                  "choices": {
+                    "checklist": "Checklist",
+                    "map": "Map",
+                    "leaf": "Leaf"
+                  },
+                  "allow_null": 1,
+                  "return_format": "value"
+                },
+                {
+                  "key": "field_theme_why_choose_feature_title",
+                  "label": "Title",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_theme_why_choose_feature_description",
+                  "label": "Description",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 2,
+                  "new_lines": ""
+                }
+              ]
+            },
+            {
+              "key": "field_theme_why_choose_stats",
+              "label": "Statistics",
+              "name": "stats",
+              "type": "repeater",
+              "layout": "table",
+              "button_label": "Add statistic",
+              "sub_fields": [
+                {
+                  "key": "field_theme_why_choose_stat_value",
+                  "label": "Value",
+                  "name": "value",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_theme_why_choose_stat_label",
+                  "label": "Label",
+                  "name": "label",
+                  "type": "text",
+                  "required": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "button_label": "Add section"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "templates/flexible.php"
+      }
+    ]
+  ],
+  "active": true,
+  "show_in_rest": 0
+}

@@ -4,6 +4,9 @@ import collapse from "@alpinejs/collapse";
 import focus from "@alpinejs/focus";
 import "taos";
 import Lenis from "lenis";
+import "./counter.js";
+import "./reveal.js";
+import "./snowfall.js";
 
 Alpine.plugin(collapse);
 Alpine.plugin(focus);

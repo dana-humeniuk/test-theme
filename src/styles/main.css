@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./why-choose.css";
+@import "./holiday.css";
 @plugin "@tailwindcss/typography";
 
 /*
